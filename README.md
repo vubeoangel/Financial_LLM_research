@@ -144,17 +144,6 @@ RP1/
 └── Ngoc_Kazuma_Assignment1_Report.docx # Assignment report
 ```
 
----
-
-## 🎬 Presentation & Report
-
-- **Video presentation script:** [Presentation_Script.md](Presentation_Script.md) — 12-minute walkthrough of methodology, results, and implications
-- **Full research report:** RP1_Research_Report.docx — comprehensive write-up with statistical analysis, literature review, and caveats
-- **Key enhancements (HD-level):**
-  - Non-parametric bootstrap confidence intervals + McNemar's test
-  - Data contamination discussion (FPB public since 2014)
-  - Fairness disclosure (FinBERT fine-tuned on FPB; LLMs were not)
-  - Literature placement (anchored to Araci 2019, FinBen leaderboard, Liapis et al. 2025)
 
 ---
 
@@ -204,8 +193,6 @@ Financial PhraseBank has been public since 2014 and on Hugging Face since ~2020.
 
 This project was built out of curiosity — comparing what academic "best practices" (specialized models) actually deliver against the flexibility of general-purpose LLMs. Feel free to reach out!
 
-**Contact:** [your email]  
-**LinkedIn:** [your profile]
 
 ---
 
