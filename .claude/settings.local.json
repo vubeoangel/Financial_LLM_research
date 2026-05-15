@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Read(//usr/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12 -m pip install python-docx python-pptx -q)",
+      "Bash(/Library/Frameworks/Python.framework/Versions/3.12/bin/python3.12 *)"
+    ]
+  }
+}

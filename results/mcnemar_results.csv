@@ -1,0 +1,11 @@
+comparison,model_A,strategy_A,model_B,strategy_B,b,c,p_value
+GPT-OSS zero vs few,gpt-oss-120b,zero-shot,gpt-oss-120b,few-shot,1,1,1.0
+GPT-OSS zero vs CoT,gpt-oss-120b,zero-shot,gpt-oss-120b,cot,5,0,0.0625
+GPT-OSS zero vs Qwen few,gpt-oss-120b,zero-shot,qwen-3-235b-a22b-instruct-2507,few-shot,2,1,1.0
+Qwen few vs CoT,qwen-3-235b-a22b-instruct-2507,few-shot,qwen-3-235b-a22b-instruct-2507,cot,6,2,0.2891
+Qwen few vs zero,qwen-3-235b-a22b-instruct-2507,few-shot,qwen-3-235b-a22b-instruct-2507,zero-shot,11,2,0.0225
+Llama CoT vs zero,llama3.1-8b,cot,llama3.1-8b,zero-shot,8,6,0.7905
+Llama CoT vs few,llama3.1-8b,cot,llama3.1-8b,few-shot,13,7,0.2632
+GPT-OSS zero vs VADER,gpt-oss-120b,zero-shot,VADER,-,42,0,0.0
+GPT-OSS zero vs Llama zero,gpt-oss-120b,zero-shot,llama3.1-8b,zero-shot,8,0,0.0078
+Qwen few vs Llama few,qwen-3-235b-a22b-instruct-2507,few-shot,llama3.1-8b,few-shot,13,2,0.0074
